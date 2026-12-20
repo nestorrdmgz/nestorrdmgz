@@ -37,8 +37,16 @@ I also completed an Erasmus exchange at Rzeszów University of Technology in Pol
 - Technology for public safety
 - Building practical tools that solve real problems
 
+## Let's connect
+
+<p>
+  <a href="https://www.linkedin.com/in/nestorrdmgz"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:nestorrdmgz@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+- **Email:** [nestorrdmgz@gmail.com](mailto:nestorrdmgz@gmail.com)
+- **LinkedIn:** [linkedin.com/in/nestorrdmgz](https://www.linkedin.com/in/nestorrdmgz)
+
 ---
 
 <p align="center"><em>Always learning, building and looking for ways to make technology useful.</em></p>
-
-<!-- Add your LinkedIn profile link once its URL is available. -->
